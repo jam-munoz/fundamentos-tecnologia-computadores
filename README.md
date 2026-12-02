@@ -1,12 +1,10 @@
-# Fundamentals of Computer Technology
+# Introduction to Microcontrollers and Embedded Systems
 
-Programming labs for the Fundamentals of Computer Technology course, using an ESP32 board.
+Programming labs for the introduction to microcontrollers and embedded systems course, using an ESP32 board.
 
 ## Project photo
 
-![Final project wired on a breadboard](images/protoboard.jpg)
-
-_Add the breadboard photo at `images/protoboard.jpg`._
+![Final project wired on a breadboard](project.jpg)
 
 ## Labs
 
